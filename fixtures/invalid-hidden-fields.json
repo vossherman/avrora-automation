@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "method2": {
+    "main": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "cin",
+          "type": "iostream",
+          "desc": "ввод количества и сторон"
+        },
+        {
+          "id": 2,
+          "name": "cout",
+          "type": "iostream",
+          "desc": "вывод результатов"
+        }
+      ],
+      "functions": [
+        {
+          "id": 1,
+          "name": "readValue",
+          "semantics": "чтение числа"
+        },
+        {
+          "id": 2,
+          "name": "showValue",
+          "semantics": "вывод числа"
+        }
+      ],
+      "custom": [
+        {
+          "id": 1,
+          "name": ""
+        }
+      ]
+    },
+    "classes": []
+  },
+  "algo2": [
+    {
+      "kind": "0",
+      "class": "",
+      "access": "",
+      "name": "main",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "проверка переходов счётчика",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Увеличить значение на 1",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Увеличить значение на 2",
+          "next": "3",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 3,
+          "predicate": "",
+          "actions": "Увеличить значение на 3",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "Counter",
+      "access": "public",
+      "name": "readValue",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "проверка переходов счётчика",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Увеличить значение на 1",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Увеличить значение на 2",
+          "next": "3",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 3,
+          "predicate": "",
+          "actions": "Увеличить значение на 3",
+          "next": "4",
+          "comment": ""
+        },
+        {
+          "id": 3,
+          "no": 4,
+          "predicate": "",
+          "actions": "Увеличить значение на 4",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "Counter",
+      "access": "public",
+      "name": "showValue",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "проверка переходов счётчика",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Увеличить значение на 1",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Увеличить значение на 2",
+          "next": "3",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 3,
+          "predicate": "",
+          "actions": "Увеличить значение на 3",
+          "next": "4",
+          "comment": ""
+        },
+        {
+          "id": 3,
+          "no": 4,
+          "predicate": "",
+          "actions": "Увеличить значение на 4",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "Counter",
+      "access": "public",
+      "name": "addOne",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "проверка переходов счётчика",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Увеличить значение на 1",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Увеличить значение на 2",
+          "next": "3",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 3,
+          "predicate": "",
+          "actions": "Увеличить значение на 3",
+          "next": "4",
+          "comment": ""
+        },
+        {
+          "id": 3,
+          "no": 4,
+          "predicate": "",
+          "actions": "Увеличить значение на 4",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "Counter",
+      "access": "public",
+      "name": "addTwo",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "проверка переходов счётчика",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Увеличить значение на 1",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Увеличить значение на 2",
+          "next": "3",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 3,
+          "predicate": "",
+          "actions": "Увеличить значение на 3",
+          "next": "4",
+          "comment": ""
+        },
+        {
+          "id": 3,
+          "no": 4,
+          "predicate": "",
+          "actions": "Увеличить значение на 4",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    }
+  ]
+}

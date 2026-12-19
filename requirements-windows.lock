@@ -1,0 +1,11 @@
+# Installed and checked with Windows CPython 3.13 x64.
+customtkinter==5.2.2
+tkinterdnd2==0.4.3
+darkdetect==0.8.0
+packaging==26.3
+pywinauto==0.6.9; sys_platform == "win32"
+comtypes==1.4.17; sys_platform == "win32"
+pywin32==312; sys_platform == "win32"
+six==1.17.0; sys_platform == "win32"
+pynput==1.8.1; sys_platform == "win32"
+pyperclip==1.11.0; sys_platform == "win32"

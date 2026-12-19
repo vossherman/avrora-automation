@@ -1,0 +1,19 @@
+[project]
+name = "avrora-ui-automation"
+version = "1.0.0"
+description = "Windows UI assistant for the original Avrora client"
+requires-python = ">=3.11"
+dependencies = ["customtkinter==5.2.2", "tkinterdnd2==0.4.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+windows = ["pywinauto>=0.6.9,<0.7; sys_platform == 'win32'", "pynput==1.8.1; sys_platform == 'win32'", "pyperclip==1.11.0; sys_platform == 'win32'"]
+
+[project.scripts]
+avrora-assistant = "avrora_automation.gui:run"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit"]
+addopts = "-ra"
+pythonpath = ["src"]
+markers = ["manual_ui: explicitly launched live-window scenario"]

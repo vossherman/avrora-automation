@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "method2": {
+    "main": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "cin",
+          "type": "iostream",
+          "desc": "ввод количества и сторон"
+        },
+        {
+          "id": 2,
+          "name": "cout",
+          "type": "iostream",
+          "desc": "вывод результатов"
+        },
+        {
+          "id": 3,
+          "name": "sq",
+          "type": "Square",
+          "desc": "текущий квадрат"
+        }
+      ],
+      "functions": [
+        {
+          "id": 1,
+          "name": "readSide",
+          "semantics": "чтение стороны квадрата из потока"
+        }
+      ],
+      "custom": [
+        {
+          "id": 1,
+          "name": "for - цикл по фигурам"
+        },
+        {
+          "id": 2,
+          "name": "if else - условный оператор"
+        }
+      ]
+    },
+    "classes": [
+      {
+        "name": "Shape",
+        "desc": "базовая фигура с названием",
+        "bases": [],
+        "fields": [
+          {
+            "id": 1,
+            "semantics": "название фигуры",
+            "name": "title",
+            "type": "std::string",
+            "mod": "protected"
+          }
+        ],
+        "methods": [
+          {
+            "id": 1,
+            "name": "Shape",
+            "semantics": "создание фигуры с названием"
+          },
+          {
+            "id": 2,
+            "name": "~Shape",
+            "semantics": "завершение жизни фигуры"
+          },
+          {
+            "id": 3,
+            "name": "describe",
+            "semantics": "получение названия фигуры"
+          }
+        ]
+      },
+      {
+        "name": "Counted",
+        "desc": "хранение порядкового номера объекта",
+        "bases": [],
+        "fields": [
+          {
+            "id": 1,
+            "semantics": "порядковый номер",
+            "name": "number",
+            "type": "int",
+            "mod": "public"
+          }
+        ],
+        "methods": [
+          {
+            "id": 1,
+            "name": "Counted",
+            "semantics": "установка порядкового номера"
+          }
+        ]
+      },
+      {
+        "name": "Square",
+        "desc": "квадрат с номером и площадью",
+        "bases": [
+          {
+            "id": 1,
+            "is_virtual": false,
+            "name": "Shape",
+            "mod": "public"
+          },
+          {
+            "id": 2,
+            "is_virtual": true,
+            "name": "Counted",
+            "mod": "protected"
+          }
+        ],
+        "fields": [
+          {
+            "id": 1,
+            "semantics": "длина стороны",
+            "name": "side",
+            "type": "int",
+            "mod": "private"
+          }
+        ],
+        "methods": [
+          {
+            "id": 1,
+            "name": "Square",
+            "semantics": "создание квадрата"
+          },
+          {
+            "id": 2,
+            "name": "area",
+            "semantics": "вычисление площади"
+          }
+        ]
+      }
+    ]
+  },
+  "algo2": [
+    {
+      "kind": "2",
+      "class": "Shape",
+      "access": "public",
+      "name": "Shape",
+      "params": "const std::string& title - название фигуры",
+      "ret": "",
+      "func": "создание фигуры с названием",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Запомнить title в поле title",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "3",
+      "class": "Shape",
+      "access": "public",
+      "name": "~Shape",
+      "params": "",
+      "ret": "",
+      "func": "завершение жизни фигуры",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Завершить работу объекта",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "1",
+      "class": "Shape",
+      "access": "public",
+      "name": "describe",
+      "params": "",
+      "ret": "std::string - название фигуры",
+      "func": "получение названия фигуры",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Вернуть title",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "2",
+      "class": "Counted",
+      "access": "public",
+      "name": "Counted",
+      "params": "int number - порядковый номер",
+      "ret": "",
+      "func": "установка порядкового номера",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Запомнить number в поле number",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "2",
+      "class": "Square",
+      "access": "public",
+      "name": "Square",
+      "params": "int side, int number - сторона и номер",
+      "ret": "",
+      "func": "создание квадрата с номером",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Вызвать Counted(number) и Shape(&quot;square&quot;)<br/>Запомнить side в поле side",
+          "next": "0",
+          "comment": "виртуальная база инициализируется здесь"
+        }
+      ]
+    },
+    {
+      "kind": "1",
+      "class": "Square",
+      "access": "public",
+      "name": "area",
+      "params": "",
+      "ret": "int - площадь квадрата",
+      "func": "вычисление площади квадрата",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Вернуть side * side",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "",
+      "access": "",
+      "name": "readSide",
+      "params": "std::istream& in - поток ввода",
+      "ret": "int - прочитанная сторона",
+      "func": "чтение стороны квадрата из потока",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Прочитать value из in",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Вернуть value",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "0",
+      "class": "",
+      "access": "",
+      "name": "main",
+      "params": "",
+      "ret": "int - код завершения программы",
+      "func": "обработка последовательности квадратов",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Ввести количество n<br/>Установить i = 0",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "i &lt; n",
+          "actions": "side = readSide(cin)",
+          "next": "3",
+          "comment": "цикл по фигурам",
+          "__rowspan": {
+            "no": 2
+          }
+        },
+        {
+          "id": 2,
+          "no": 2,
+          "predicate": "",
+          "actions": "Вернуть 0",
+          "next": "0",
+          "comment": ""
+        },
+        {
+          "id": 3,
+          "no": 3,
+          "predicate": "side &lt; 0",
+          "actions": "Вывести &quot;skip&quot;",
+          "next": "4",
+          "comment": "проверка знака &amp; вывод",
+          "__rowspan": {
+            "no": 2
+          }
+        },
+        {
+          "id": 4,
+          "no": 3,
+          "predicate": "",
+          "actions": "Создать sq = Square(side, i + 1)<br/>Вывести sq.describe() и sq.area()",
+          "next": "4",
+          "comment": ""
+        },
+        {
+          "id": 5,
+          "no": 4,
+          "predicate": "",
+          "actions": "i = i + 1",
+          "next": "2",
+          "comment": "переход назад к условию цикла"
+        }
+      ]
+    }
+  ],
+  "mxGraphScheme": "",
+  "task_text": "Технический пример полного покрытия помощника, не решение задания.",
+  "code": {
+    "version": 1,
+    "folders": [
+      {
+        "id": 0,
+        "name": "Header Files"
+      },
+      {
+        "id": 1,
+        "name": "Source Files"
+      }
+    ],
+    "files": [
+      {
+        "name": "Shape.h",
+        "folder": 0,
+        "folder_name": "Header Files",
+        "content": "#ifndef SHAPE_H\n#define SHAPE_H\n\n#include <string>\n\n// Базовая фигура с названием\nclass Shape {\nprotected:\n\tstd::string title;\npublic:\n\tShape(const std::string& title);\n\tvirtual ~Shape();\n\tstd::string describe() const;\n};\n\n#endif\n"
+      },
+      {
+        "name": "Shape.cpp",
+        "folder": 1,
+        "folder_name": "Source Files",
+        "content": "#include \"Shape.h\"\n\nShape::Shape(const std::string& title) : title(title) {\n}\n\nShape::~Shape() {\n}\n\nstd::string Shape::describe() const {\n\treturn title;\n}\n"
+      },
+      {
+        "name": "Counted.h",
+        "folder": 0,
+        "folder_name": "Header Files",
+        "content": "#ifndef COUNTED_H\n#define COUNTED_H\n\n// Порядковый номер объекта\nclass Counted {\npublic:\n\tint number;\n\tCounted(int number);\n};\n\n#endif\n"
+      },
+      {
+        "name": "Counted.cpp",
+        "folder": 1,
+        "folder_name": "Source Files",
+        "content": "#include \"Counted.h\"\n\nCounted::Counted(int number) : number(number) {\n}\n"
+      },
+      {
+        "name": "Square.h",
+        "folder": 0,
+        "folder_name": "Header Files",
+        "content": "#ifndef SQUARE_H\n#define SQUARE_H\n\n#include \"Shape.h\"\n#include \"Counted.h\"\n\nclass Square : public Shape, protected virtual Counted {\nprivate:\n\tint side;\npublic:\n\tSquare(int side, int number);\n\tint area() const;\n};\n\n#endif\n"
+      },
+      {
+        "name": "Square.cpp",
+        "folder": 1,
+        "folder_name": "Source Files",
+        "content": "#include \"Square.h\"\n\nSquare::Square(int side, int number) : Counted(number), Shape(\"square\"), side(side) {\n}\n\nint Square::area() const {\n\treturn side * side;\n}\n"
+      },
+      {
+        "name": "main.cpp",
+        "folder": 1,
+        "folder_name": "Source Files",
+        "content": "#include <iostream>\n#include \"Square.h\"\n\n// Чтение стороны квадрата из потока\nint readSide(std::istream& in) {\n\tint value = 0;\n\tin >> value;\n\treturn value;\n}\n\nint main() {\n\tint n = 0;\n\tstd::cin >> n;\n\tfor (int i = 0; i < n; i++) {\n\t\tint side = readSide(std::cin);\n\t\tif (side < 0) {\n\t\t\tstd::cout << \"skip\" << '\\n';\n\t\t} else {\n\t\t\tSquare sq(side, i + 1);\n\t\t\tstd::cout << sq.describe() << \" \" << sq.area() << '\\n';\n\t\t}\n\t}\n\treturn 0;\n}\n"
+      }
+    ]
+  },
+  "tests": [
+    {
+      "input": "1\n2\n",
+      "output": "square 4\n",
+      "comment": "один квадрат"
+    },
+    {
+      "input": "3\n1\n-5\n3\n",
+      "output": "square 1\nskip\nsquare 9\n",
+      "comment": "отрицательная сторона пропускается"
+    },
+    {
+      "input": "2\n0\n10\n",
+      "output": "square 0\nsquare 100\n",
+      "comment": "нулевая и большая сторона"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "method2": {
+    "main": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "demo",
+          "type": "Demo",
+          "desc": "демонстрационный объект"
+        }
+      ],
+      "functions": [],
+      "custom": [
+        {
+          "id": 1,
+          "name": "if else - условный оператор"
+        }
+      ]
+    },
+    "classes": [
+      {
+        "name": "Base",
+        "desc": "базовый класс примера",
+        "bases": [],
+        "fields": [],
+        "methods": []
+      },
+      {
+        "name": "Demo",
+        "desc": "класс для проверки заполнения",
+        "bases": [
+          {
+            "id": 1,
+            "is_virtual": true,
+            "name": "Base",
+            "mod": "public"
+          }
+        ],
+        "fields": [
+          {
+            "id": 1,
+            "semantics": "значение объекта",
+            "name": "value",
+            "type": "int",
+            "mod": "private"
+          }
+        ],
+        "methods": [
+          {
+            "id": 1,
+            "name": "Demo",
+            "semantics": "создание демонстрационного объекта"
+          },
+          {
+            "id": 2,
+            "name": "~Demo",
+            "semantics": "завершение жизни демонстрационного объекта"
+          },
+          {
+            "id": 3,
+            "name": "update",
+            "semantics": "обновление значения демонстрационного объекта"
+          }
+        ]
+      }
+    ]
+  },
+  "algo2": [
+    {
+      "kind": "0",
+      "class": "",
+      "access": "",
+      "name": "main",
+      "params": "",
+      "ret": "целое - индикатор завершения программы",
+      "func": "демонстрационный основной алгоритм",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Создать объект demo класса Demo",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 1,
+          "no": 2,
+          "predicate": "",
+          "actions": "Завершить программу",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "2",
+      "class": "Demo",
+      "access": "public",
+      "name": "Demo",
+      "params": "",
+      "ret": "",
+      "func": "создание демонстрационного объекта",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Установить value равным нулю",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "3",
+      "class": "Demo",
+      "access": "public",
+      "name": "~Demo",
+      "params": "",
+      "ret": "",
+      "func": "завершение жизни демонстрационного объекта",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "",
+          "actions": "Завершить работу деструктора",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "kind": "1",
+      "class": "Demo",
+      "access": "public",
+      "name": "update",
+      "params": "",
+      "ret": "нет - результат не возвращается",
+      "func": "обновление значения демонстрационного объекта",
+      "algo": [
+        {
+          "id": 0,
+          "no": 1,
+          "predicate": "value &lt; 0",
+          "actions": "Установить value равным нулю",
+          "next": "2",
+          "comment": "",
+          "__rowspan": {
+            "no": 2
+          }
+        },
+        {
+          "id": 1,
+          "no": 1,
+          "predicate": "",
+          "actions": "Сохранить текущее значение",
+          "next": "2",
+          "comment": ""
+        },
+        {
+          "id": 2,
+          "no": 2,
+          "predicate": "",
+          "actions": "Завершить обновление",
+          "next": "0",
+          "comment": ""
+        }
+      ]
+    }
+  ]
+}
